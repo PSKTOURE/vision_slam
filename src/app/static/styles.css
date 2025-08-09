@@ -1,0 +1,43 @@
+/* styles.css */
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #333; /* Set background color to dark grey */
+    color: #fff; /* Set text color to white */
+}
+
+#framesContainer {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 20px;
+}
+
+#webcamContainer, #transformedContainer {
+    width: 50%;
+    box-sizing: border-box;
+}
+
+#webcamFeed, #transformedFrame {
+    width: 100%;
+    height: auto;
+}
+
+button {
+    font-size: 20px; /* Increase font size */
+    padding: 30px 20px; /* Increase padding */
+    width: 200px; /* Optional: set a specific width */
+    height: 100px; /* Optional: set a specific height */
+    margin: 10px; /* Add space around the button */
+}
+
+input[type="file"] {
+    font-size: 20px; /* Increase font size */
+    padding: 15px 30px; /* Increase padding */
+    width: 220px; /* Optional: set a specific width */
+    height: 60px; /* Optional: set a specific height */
+    margin-right: 150px; /* Add space around the button */
+}

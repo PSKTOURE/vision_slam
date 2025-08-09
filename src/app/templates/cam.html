@@ -1,0 +1,54 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webcam Feed with Transformation</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='styles.css') }}"
+    />
+  </head>
+  <body>
+    <h1>Webcam Feed with Transformation</h1>
+    <p>
+      <strong>
+      First upload a reference image. Then start the webcam feed, hold in front
+      of the camera someting that contains the reference image and try moving
+      it in front of the camera. The transformed frame will be displayed alongside the original webcam feed.
+      </strong>
+    <div>
+      <!-- Button to upload reference image -->
+      <input type="file" id="imageUpload" accept=".png, .jpg, .jpeg, .gif" />
+      <button onclick="uploadReferenceImage()">Upload Reference Image</button>
+      <!-- Add a button for uploading a second image-->
+      <!--<input type="file" id="imageUpload" accept=".png, .jpg, .jpeg, .gif" />
+      <button onclick="uploadReferenceImage()">Upload Second Image</button>-->
+    </div>
+
+    <div>
+      <!-- Add a new button for starting the camera feed -->
+      <button onclick="startWebcamFeed()">Start Webcam Feed</button>
+      <!-- Add a new button for stopping the camera feed -->
+      <button onclick="stopWebcamFeed()">Stop Webcam Feed</button>
+    </div>
+    <div id="framesContainer">
+      <div id="webcamContainer">
+        <h2>Original Webcam Feed</h2>
+        <video
+          id="webcamFeed"
+          style="display: none"
+          autoplay
+          playsinline
+        ></video>
+      </div>
+      <div id="transformedContainer">
+        <h2>Transformed Frame</h2>
+        <img src="" id="transformedFrame" />
+      </div>
+    </div>
+
+    <!-- Include the script.js file -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>

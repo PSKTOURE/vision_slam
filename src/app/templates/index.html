@@ -1,0 +1,36 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Webcam Feed with Transformation</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+
+<body>
+  <h1>Home Page</h1>
+  <div>
+    <!-- Add a new button for navigating to the second page -->
+    <a href="{{ url_for('cam') }}"><button>Test Homgraphy transformation</button></a>
+  </div>
+  <!-- Add space between the buttons -->
+  <div style="height: 20px;"></div>
+  <div>
+    <!-- Add a new button for dash -->
+    <button onclick="viewPlot()">View Plots</button>
+  </div>
+  <div>
+    <button onclick="openGradio()">Open Gradio</button>
+  </div>
+  <div style="display: flex; justify-content: center;">
+    <!-- Gradio-->
+    <iframe id="gradioFrame" src="http://localhost:7861/" width="1400px" height="600px" style="border: none;"
+      hidden></iframe>
+  </div>
+
+  <!-- Include the script.js file -->
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
